@@ -1,5 +1,5 @@
 .idea
 .osp
-dappFrontend/json/chainsData.json
 dappFrontend/json/chainsDataTest.json
 dappFrontend/txt/chainsTest.txt
+contracts
