@@ -39,6 +39,7 @@
 
 ### Versions
 
+- [v2.0.1](https://github.com/DAppCrypto/DAppCrypto.github.io/releases/tag/v2.0.1) - Localization. Added full localization and support for 25 languages.
 - [v2.0.0](https://github.com/DAppCrypto/DAppCrypto.github.io/releases/tag/v2.0.0) - New UI, boosted speed, uncompromised security.
 - [v1.0.60](https://github.com/DAppCrypto/DAppCrypto.github.io/releases/tag/v1.0.60) - CPay update contracts, Ethereum, BSC, Arbitrum, Base, Polygon. Support AML.
 - [v1.0.59](https://github.com/DAppCrypto/DAppCrypto.github.io/releases/tag/v1.0.59) - CPay update contracts, Ethereum, BSC, Arbitrum, Base, Polygon. Support tax for service and partners.
