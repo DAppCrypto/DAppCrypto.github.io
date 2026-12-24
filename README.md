@@ -39,6 +39,7 @@
 
 ### Versions
 
+- [v2.0.4](https://github.com/DAppCrypto/DAppCrypto.github.io/releases/tag/v2.0.4) - AML, KYT/Wallet.
 - [v2.0.3](https://github.com/DAppCrypto/DAppCrypto.github.io/releases/tag/v2.0.3) - Trade and swap any DEX token with integrated live charts.
 - [v2.0.1](https://github.com/DAppCrypto/DAppCrypto.github.io/releases/tag/v2.0.1) - Localization. Added full localization and support for 25 languages.
 - [v2.0.0](https://github.com/DAppCrypto/DAppCrypto.github.io/releases/tag/v2.0.0) - New UI, boosted speed, uncompromised security.
