@@ -39,6 +39,7 @@
 
 ### Versions
 
+- [v2.0.6](https://github.com/DAppCrypto/DAppCrypto.github.io/releases/tag/v2.0.6) - NFTItemTg Page.
 - [v2.0.5](https://github.com/DAppCrypto/DAppCrypto.github.io/releases/tag/v2.0.5) - CPayInvoiceTg Page.
 - [v2.0.4](https://github.com/DAppCrypto/DAppCrypto.github.io/releases/tag/v2.0.4) - AML, KYT/Wallet.
 - [v2.0.3](https://github.com/DAppCrypto/DAppCrypto.github.io/releases/tag/v2.0.3) - Trade and swap any DEX token with integrated live charts.
